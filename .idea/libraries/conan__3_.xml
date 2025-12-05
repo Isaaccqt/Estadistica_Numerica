@@ -1,0 +1,9 @@
+<component name="libraryTable">
+  <library name="conan (3)">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/libs/conan.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>
